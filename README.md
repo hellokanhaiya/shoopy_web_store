@@ -1,0 +1,1 @@
+# shoopy_web_store
